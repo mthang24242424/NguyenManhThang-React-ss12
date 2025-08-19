@@ -1,0 +1,55 @@
+.table-container {
+  margin: 20px;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+  font-family: Arial, sans-serif;
+}
+
+.custom-table thead {
+  background-color: #f9fbfd;
+}
+
+.custom-table th {
+  text-align: left;
+  padding: 12px;
+  color: #7a8594;
+  font-weight: 600;
+}
+
+.custom-table td {
+  padding: 12px;
+  color: #333;
+  border-top: 1px solid #f0f0f0;
+}
+
+.btn-edit {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  margin-right: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-edit:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #c0392b;
+}

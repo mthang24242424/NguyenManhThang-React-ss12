@@ -1,0 +1,67 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.header {
+  background-color: #b0bec5;
+  padding: 20px;
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.navigation {
+  background-color: #78909c;
+  padding: 10px;
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+}
+
+.menu {
+  background-color: #4caf50;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex: 1;
+}
+
+.main {
+  background-color: #ffebee;
+  display: flex;
+  flex-wrap: wrap;
+  flex: 3;
+}
+.child{
+    display: flex;
+    width: 100%;
+    margin: 2%;
+    gap: 2%;
+    
+}
+.cart {
+  background-color: white;
+  width: 24%;
+  height: 100%;
+  border: 1px solid #ddd;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.article {
+  background-color: #81d4fa;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
